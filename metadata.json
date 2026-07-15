@@ -1,0 +1,6 @@
+{
+  "name": "Book Dashboard & RAG Recommender",
+  "description": "도서 가격/출판사/키워드 분석 대시보드와 스마트한 RAG 기반 도서 추천 챗봇 서비스",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
